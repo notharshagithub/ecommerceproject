@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: razorpayproject
+  data:
+    mongodb:
+      uri: mongodb+srv://appleman9812_db_user:77H3s4zw3vPHqCAT@cluster0.awvdwv5.mongodb.net/ecommerce?appName=Cluster0
+      # For MongoDB Atlas, use:
+      # uri: mongodb+srv://<username>:<password>@cluster.mongodb.net/ecommerce
+  
+server:
+  port: 8080
+
+# Payment Configuration
+payment:
+  mock:
+    enabled: true
+    service-url: http://localhost:8081
+  razorpay:
+    enabled: false
+    key-id: ${RAZORPAY_KEY_ID:your_razorpay_key_id}
+    key-secret: ${RAZORPAY_KEY_SECRET:your_razorpay_key_secret}
+    webhook-secret: ${RAZORPAY_WEBHOOK_SECRET:your_webhook_secret}
+
+# Logging
+logging:
+  level:
+    com.example.ecommerce: DEBUG
+    org.springframework.data.mongodb: DEBUG
