@@ -430,7 +430,7 @@ This project is for educational purposes.
 
 ## 👥 Contributors
 
-- [Your Name]
+- Harsha Shetty
 
 ## 🆘 Support
 
